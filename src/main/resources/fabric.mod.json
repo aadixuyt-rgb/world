@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "worldfx",
+  "version": "${version}",
+  "name": "WorldFX",
+  "description": "A client-side World and Particles visual mod with its own settings GUI.",
+  "authors": ["OpenAI"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.worldfx.client.WorldFxClient"]
+  },
+  "mixins": ["worldfx.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
