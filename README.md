@@ -40,7 +40,7 @@ Requirements: Java 21, Gradle 8.12 (or a compatible Gradle 8.x release), and int
 gradle build
 ```
 
-The mod JAR is created in `build/libs/WorldFX-1.0.0.jar`. Put that JAR in the `mods` folder of a Fabric 1.21.4 instance with Fabric API installed.
+The mod JAR is created in `build/libs/WorldFX-1.0.1.jar`. Put that JAR in the `mods` folder of a Fabric 1.21.4 instance with Fabric API installed.
 
 ## Source basis and version note
 
